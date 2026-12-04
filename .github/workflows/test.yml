@@ -17,6 +17,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node-version }}
+          allow-alpha: true
       - run: npm ci
       - run: npm test
 
