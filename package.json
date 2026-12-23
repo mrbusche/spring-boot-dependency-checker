@@ -29,7 +29,7 @@
   "dependencies": {
     "fast-xml-parser": "5.12.1",
     "gradle-to-js": "3.0.3",
-    "node-html-parser": "9.0.18"
+    "node-html-parser": "9.0.22"
   },
   "devDependencies": {
     "oxfmt": "0.82.0",
