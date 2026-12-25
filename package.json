@@ -1,6 +1,6 @@
 {
   "name": "spring-boot-dependency-checker",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Spring Boot Dependency Checker - validate that you're using the versions Spring Boot has approved with your project.",
   "keywords": [
     "managed dependencies",
@@ -27,13 +27,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "fast-xml-parser": "5.12.1",
-    "gradle-to-js": "3.0.3",
-    "node-html-parser": "9.0.22"
+    "fast-xml-parser": "5.12.2",
+    "gradle-to-js": "3.0.4",
+    "node-html-parser": "9.0.23"
   },
   "devDependencies": {
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "vitest": "5.1.2"
   },
   "engines": {
